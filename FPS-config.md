@@ -1,3 +1,4 @@
+# Mastercomfig (+25% performance)
 Installing an FPS config is one of the best ways to increase your FPS and game responsiveness. There are so many configs used by different people, and theres a lot of conflicting information. 
 
 The best FPS config is "mastercomfig" by mastercoms. It is widely regarded as the best FPS config for TF2, and is updated frequently. 
